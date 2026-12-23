@@ -6,7 +6,7 @@
     {
       "name": "khaime",
       "source": "./plugins/khaime",
-      "description": "Ask about your Khaime store's sales, orders, customers and visitors, add products, and design your website as a draft you publish.",
+      "description": "Ask about your Khaime store's sales, orders, customers and visitors, add products, design your website and put it live on Khaime.",
       "category": "business"
     }
   ]

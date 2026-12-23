@@ -1,6 +1,6 @@
 # Khaime for Claude
 
-Run your [Khaime](https://khaime.com) store from Claude. Ask how sales are going, find orders to deliver, see what is running low, add products, and design your website. Products and website changes stay drafts until you publish them in Khaime.
+Run your [Khaime](https://khaime.com) store from Claude. Ask how sales are going, find orders to deliver, see what is running low, add products, design your website and put it live. Khaime hosts the store: products, prices, currencies, stock and checkout. Nothing goes live until you say yes.
 
 ## Install in Claude Code
 
@@ -22,10 +22,11 @@ Settings → Connectors → Add custom connector → `https://api.khaime.com/api
 - "Which products are running low?"
 - "Add a linen shirt at $45, with a short description."
 - "Design a website for my store."
+- "I like it. Put it live."
 
 ## What it can do
 
-You choose when you connect: **Read only**, or **Read and create**. It never charges, refunds, pays out or sends messages, and it sees only the business you connected. Reports need the Growth plan or higher; products and the website work on every plan.
+You choose when you connect: **Read only**, **Read and create**, or **Create and publish**. It never charges, refunds, pays out or sends messages, and it sees only the business you connected. Reports need the Growth plan or higher; products and the website work on every plan.
 
 Switch it off any time in Khaime under Settings → Apps & Integrations → AI Assistants.
 

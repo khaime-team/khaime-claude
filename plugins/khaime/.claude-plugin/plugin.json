@@ -1,7 +1,7 @@
 {
   "name": "khaime",
   "version": "1.0.0",
-  "description": "Ask about your Khaime store's sales, orders, customers and visitors, add products, and design your website as a draft you publish.",
+  "description": "Ask about your Khaime store's sales, orders, customers and visitors, add products, design your website and put it live on Khaime.",
   "author": { "name": "Khaime", "email": "support@khaime.ai", "url": "https://khaime.com" },
   "homepage": "https://docs.khaime.com/ai-builders/claude",
   "privacyPolicyUrl": "https://khaime.com/privacy#ai-assistants",
