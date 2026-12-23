@@ -13,7 +13,7 @@ Then run `/mcp`, choose **khaime** and sign in to your Khaime account.
 
 ## Connect in Claude (web, desktop and phone)
 
-Settings → Connectors → Add custom connector → `https://api.khaime.com/api/v1/mcp` → Connect → sign in → Allow.
+Settings → Connectors → Add custom connector → `https://khaime.com/mcp` → Connect → sign in → Allow.
 
 ## Try asking
 
