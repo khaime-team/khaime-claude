@@ -1,0 +1,13 @@
+{
+  "name": "khaime",
+  "owner": { "name": "Khaime", "url": "https://khaime.com" },
+  "metadata": { "description": "Run your Khaime store from Claude." },
+  "plugins": [
+    {
+      "name": "khaime",
+      "source": "./plugins/khaime",
+      "description": "Ask about your Khaime store's sales, orders, customers and visitors, add products, and design your website as a draft you publish.",
+      "category": "business"
+    }
+  ]
+}

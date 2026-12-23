@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "khaime": {
+      "type": "http",
+      "url": "https://api.khaime.com/api/v1/mcp"
+    }
+  }
+}
