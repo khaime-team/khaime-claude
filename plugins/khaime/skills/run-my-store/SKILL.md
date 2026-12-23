@@ -1,6 +1,6 @@
 ---
 name: run-my-store
-description: Answers questions about the user's own Khaime store (sales, orders, stock, customers, visitors, where shoppers drop out), adds products, designs its website and puts it live on Khaime. Use when the user asks how their Khaime store or business is doing, wants to add a product to it, or wants to build, change or launch their Khaime website or online store.
+description: Answers questions about the user's own Khaime store (sales, orders, stock, customers, visitors, where shoppers drop out), adds and changes products, prices, sales, stock, discount codes and collections, designs its website and puts it live on Khaime. Use when the user asks how their Khaime store or business is doing, wants to add a product, change a price, run a sale or make a discount code, or wants to build, change or launch their Khaime website or online store.
 ---
 
 # Run my Khaime store
@@ -28,7 +28,17 @@ Answer first, in one or two sentences, with the numbers behind it. "Not measurab
 
 ## Adding a product
 
-Check `khaime_search_products` with `include_unpublished` for a product of the same name. Confirm the title, price and currency in one question, then use `khaime_create_product`. It starts unpublished.
+Check `khaime_search_products` with `include_unpublished` for a product of the same name. Confirm the title, price and currency in one question, then use `khaime_create_product`. It starts unpublished. Add its photos with `khaime_update_products`.
+
+## Prices, sales, codes and collections
+
+| The owner says | Use |
+|---|---|
+| "Change the price", "20% off these", "end the sale", "we have 12 left" | `khaime_update_products` |
+| "Make a code for 10% off" | `khaime_create_discount_code` |
+| "Group these as New in" | `khaime_create_collection` |
+
+A sale price shows on the website with the old price crossed out; a code is typed at checkout. When it is not clear which one they mean, ask. Each answers first with what shoppers would see, and is done when called again with `confirm: true` after the owner agrees. The website shows new prices by itself, with no redesign.
 
 ## What Khaime hosts
 
