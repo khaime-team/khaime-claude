@@ -26,7 +26,7 @@ Settings → Connectors → Add custom connector → `https://khaime.com/mcp` �
 
 ## What it can do
 
-You choose when you connect: **Read only**, **Read and create**, or **Create and publish**. It never charges, refunds, pays out or sends messages, and it sees only the business you connected. Reports need the Growth plan or higher; products and the website work on every plan.
+You sign in and press **Allow**. The connection covers one business and lasts 30 days. Claude asks before it changes anything shoppers can see. It never charges, refunds, pays out or sends messages. Reports need the Premium plan or higher; products and the website work on every plan.
 
 Switch it off any time in Khaime under Settings → Apps & Integrations → AI Assistants.
 

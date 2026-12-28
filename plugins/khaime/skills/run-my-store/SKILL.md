@@ -9,7 +9,7 @@ Uses the `khaime` connector that comes with this plugin. It works on the one bus
 
 ## Connecting
 
-If the khaime tools are missing or answer that sign-in is needed, the user runs `/mcp`, picks **khaime** and signs in as the store owner. **Create and publish** covers everything here; **Read and create** stops at drafts; **Read only** allows reports.
+If the khaime tools are missing or answer that sign-in is needed, the user runs `/mcp`, picks **khaime** and signs in as the store owner, then presses **Allow**. A connection covers one business and lasts 30 days; after that they connect again.
 
 ## Questions about the store
 
@@ -59,7 +59,7 @@ For words or photos on an existing page, use `khaime_get_website_page`, then `kh
 2. Show that in a few lines: the products with prices, the pages, the address, and whether checkout can take payments. Ask for one yes.
 3. On yes, call both with `confirm: true`, products first, and give the live address.
 
-If the publish tools are missing, the connection does not allow publishing. The owner can publish in Khaime, or connect again and choose **Create and publish**.
+If the publish tools are missing, the connection does not allow publishing. The owner can publish in Khaime, or connect again and press **Allow**.
 
 ## Good to know
 
